@@ -1,0 +1,110 @@
+{
+  "name": "Drew Mutchnik",
+  "headline": "Software Engineer • UIUC CS + Advertising",
+  "about": "UIUC student and product-focused engineer. Experience across Salesforce platform engineering, data analytics, and community tooling. I enjoy building practical AI/IoT projects and shipping clean, maintainable software.",
+  "location": "Champaign, IL",
+  "email": "dmutchnik@gmail.com",
+  "headshot": "images/headshot.jpg",
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/drew-mutchnik-4a25b6288/",
+    "github": "https://github.com/dmutchnik"
+  },
+  "highlights": [
+    "Design high-trust Salesforce and web experiences that combine thoughtful architecture with polished execution.",
+    "Translate ambiguous requirements into clear plans, aligning technical contributors and business stakeholders.",
+    "Lead with empathy and energy, keeping teams informed, motivated, and tracking toward outcomes."
+  ],
+  "contactMessage": "I love teaming up on pragmatic, user-centered software. Drop a note and let's build something great.",
+  "skills": [
+    "Java",
+    "C",
+    "C++",
+    "Python",
+    "Kotlin",
+    "SQL",
+    "Apex",
+    "Salesforce LWC",
+    "SOQL",
+    "AWS Lambda",
+    "AWS IoT Greengrass",
+    "Docker",
+    "Git",
+    "React.js",
+    "Vue.js",
+    "Flask",
+    "Data Analytics",
+    "MQTT",
+    "Raspberry Pi",
+    "Spanish (proficient)"
+  ],
+  "experience": [
+    {
+      "company": "Aleysian",
+      "role": "Salesforce Technical Intern",
+      "location": "Chicago, IL",
+      "start": "Jun 2025",
+      "end": "Present",
+      "summary": "Staffed as a full-time developer on a major Salesforce transformation for a top U.S. university, improving CRM workflows and data quality. Built an AI-powered staffing agent; developed Apex triggers, Lightning Web Components, and metadata migrations to enhance scalability and reuse; contributed production-ready features and documentation supporting new client contracts."
+    },
+    {
+      "company": "BoreDM",
+      "role": "Data Analytics Intern",
+      "location": "Remote",
+      "start": "Aug 2024",
+      "end": "Sep 2024",
+      "summary": "Processed and classified 1,000+ geotechnical borehole reports, transforming unstructured PDFs into model-ready datasets. Strengthened training data for AI models and improved labeling consistency; supported development of AI-driven analytics tooling."
+    },
+    {
+      "company": "TAMID Consulting Org (UIUC)",
+      "role": "Project Manager",
+      "location": "UIUC",
+      "start": "Sep 2023",
+      "end": "Present",
+      "summary": "Led a team of six consultants partnering with a startup CEO on go-to-market and community growth initiatives. Built and deployed a custom Discord bot to reward activity, increasing engagement 70%+."
+    },
+    {
+      "company": "Camp Timberlane For Boys",
+      "role": "Water Skiing Director, Senior Counselor",
+      "location": "Woodruff, WI",
+      "start": "Jun 2023",
+      "end": "Aug 2023",
+      "summary": "Led waterfront programming and supervised campers; organized and coached water-skiing activities with a focus on safety and skill progression."
+    },
+    {
+      "company": "Graeter's Ice Cream",
+      "role": "Crew Member",
+      "location": "Northbrook, IL",
+      "start": "Nov 2021",
+      "end": "Jan 2023",
+      "summary": "Customer service, point-of-sale operations, and store upkeep in a fast-paced environment."
+    }
+  ],
+  "projects": [
+    {
+      "name": "EchoPi Smart Home Assistant",
+      "description": "Modular web app integrating Spotify API, LED controls, and weather display using React and Flask. Deployed on Raspberry Pi with custom hardware interface and OLED screen.",
+      "link": ""
+    },
+    {
+      "name": "AWS IoT Vehicle Emissions Lab",
+      "description": "Course project implementing AWS Lambda and IoT Greengrass for real-time CO2 emission data processing; enabled MQTT communication between Raspberry Pi and cloud services for edge-to-cloud analytics.",
+      "link": ""
+    }
+  ],
+  "education": [
+    {
+      "school": "University of Illinois Urbana-Champaign",
+      "degree": "B.S., Computer Science + Advertising",
+      "start": "Aug 2022",
+      "end": "May 2026",
+      "location": "Champaign, IL"
+    },
+    {
+      "school": "Glenbrook North High School",
+      "degree": "High School Diploma",
+      "start": "2018",
+      "end": "2022",
+      "location": "Northbrook, IL"
+    }
+  ]
+}
