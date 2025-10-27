@@ -64,6 +64,7 @@
         location: 'Chicago, IL',
         start: 'Jun 2025',
         end: 'Present',
+        logo: 'images/aleysian-logo.jpg',
         summary:
           'Staffed as a full-time developer on a major Salesforce transformation for a top U.S. university, improving CRM workflows and data quality. Built an AI-powered staffing agent; developed Apex triggers, Lightning Web Components, and metadata migrations to enhance scalability and reuse; contributed production-ready features and documentation supporting new client contracts.',
       },
@@ -73,6 +74,7 @@
         location: 'Remote',
         start: 'Aug 2024',
         end: 'Sep 2024',
+        logo: 'images/boredm.jpg',
         summary:
           'Processed and classified 1,000+ geotechnical borehole reports, transforming unstructured PDFs into model-ready datasets. Strengthened training data for AI models and improved labeling consistency; supported development of AI-driven analytics tooling.',
       },
@@ -82,6 +84,7 @@
         location: 'UIUC',
         start: 'Sep 2023',
         end: 'Present',
+        logo: 'images/tamid.jpg',
         summary:
           'Led a team of six consultants partnering with a startup CEO on go-to-market and community growth initiatives. Built and deployed a custom Discord bot to reward activity, increasing engagement 70%+.',
       },
@@ -91,6 +94,7 @@
         location: 'Woodruff, WI',
         start: 'Jun 2023',
         end: 'Aug 2023',
+        logo: 'images/CampTimberlane-new-logo-white.jpg',
         summary:
           'Led waterfront programming and supervised campers; organized and coached water-skiing activities with a focus on safety and skill progression.',
       },
@@ -100,6 +104,7 @@
         location: 'Northbrook, IL',
         start: 'Nov 2021',
         end: 'Jan 2023',
+        logo: 'images/graeters.jpg',
         summary:
           'Customer service, point-of-sale operations, and store upkeep in a fast-paced environment.',
       },
@@ -345,14 +350,20 @@
       .map((item) => {
         const range = formatDateRange(item.start, item.end);
         const metaParts = [range, item.location].filter(Boolean);
-        return `<article class="card">
-          <h3>${item.role} • ${item.company}</h3>
-          ${
-            metaParts.length
-              ? `<p class="sub">${metaParts.join(' • ')}</p>`
-              : ''
-          }
-          <p>${item.summary || ''}</p>
+        const logo = item.logo
+          ? `<div class="experience-card-logo"><img src="${item.logo}" alt="${item.company} logo" loading="lazy"></div>`
+          : '';
+        const meta = metaParts.length ? `<p class="sub">${metaParts.join(' • ')}</p>` : '';
+        const summary = item.summary ? `<p>${item.summary}</p>` : '';
+        return `<article class="card experience-card">
+          <div class="experience-card-header">
+            ${logo}
+            <div class="experience-card-text">
+              <h3>${item.role} • ${item.company}</h3>
+              ${meta}
+            </div>
+          </div>
+          ${summary}
         </article>`;
       })
       .join('');
